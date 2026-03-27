@@ -69,7 +69,7 @@ quantum-canvas/
 
 ```bash
 # Using Git
-git clone https://github.com/vikrantproject/quantum-canvas-ai.git
+git clone https://github.com/INS-Vikrant/quantum-canvas-ai.git
 
 cd canvas-ai
 ```
